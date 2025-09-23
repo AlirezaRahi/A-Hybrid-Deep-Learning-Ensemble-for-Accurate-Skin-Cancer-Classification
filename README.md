@@ -2,10 +2,9 @@ Hybrid Deep Learning Ensemble for Accurate Skin Cancer Classification
 This repository contains the implementation of our research on skin cancer classification using a hybrid deep learning ensemble model on a large-scale dermoscopic image dataset, as presented in our publication.
 
 Publication: A Hybrid Deep Learning Ensemble for Accurate Skin Cancer Classification
-DOI: https://doi.org/10.5281/zenodo.17068223
-Publication Date: 2025
-Zenodo Record: https://zenodo.org/records/17068223
-
+DOI: [https://doi.org/10.5281/zenodo.17068223](https://doi.org/10.1101/2025.09.03.25335044)
+Publication Date:  September 09, 2025.
+https://www.medrxiv.org/content/10.1101/2025.09.03.25335044v1
 Abstract
 Skin cancer is one of the most common types of cancer worldwide, and early detection is crucial for improving patient survival rates. In this study, we propose a hybrid deep learning ensemble model for the automatic classification of dermoscopic images into benign and malignant categories. The framework integrates multiple deep learning architectures and combines their predictive strengths through a meta-learning approach. Experimental evaluations on a benchmark dataset demonstrated that the proposed ensemble achieved a classification accuracy of 91.7% and a ROC-AUC score of 0.974, outperforming individual models. These results highlight the potential of hybrid ensemble methods as reliable computer-aided diagnostic tools for dermatology, contributing to early and accurate skin cancer detection.
 
