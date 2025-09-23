@@ -75,7 +75,7 @@ For academic collaboration or research verification requests requiring access to
 
 If you use this work in your research, please cite the paper:
 
-> **Rahi, A.** (2025). *A Hybrid Deep Learning Ensemble for Accurate Skin Cancer Classification*. medRxiv. https://doi.org/10.1101/2025.09.03.25335044 :contentReference[oaicite:0]{index=0}
+> **Rahi, A.** (2025). *A Hybrid Deep Learning Ensemble for Accurate Skin Cancer Classification*. medRxiv. https://doi.org/10.1101/2025.09.03.25335044 
 
 If you use the code implementation (software, scripts, etc.), please also cite:
 
